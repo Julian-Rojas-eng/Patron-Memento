@@ -1,0 +1,4 @@
+co\edu\udistrital\memento\model\PersonajeJuego.class
+co\edu\udistrital\memento\control\GestorMementos.class
+co\edu\udistrital\memento\app\MainMementoDemo.class
+co\edu\udistrital\memento\model\PersonajeMemento.class
